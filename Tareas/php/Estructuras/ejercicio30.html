@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+</head>
+
+<body>
+  <!-- <form action="ejercicio30php.php" method="get"> Mala practica -->
+    <form action="ejercicio30php.php" method="post">
+    Nombre<input type="text" name="nombre" /><br />
+    Apellidos<input type="text" name="apellidos" /><br />
+    Genero: <input type="radio" name="genero" value="femenino">Femenino
+            <input type="radio" name="genero" value="masculino">Masculino
+            <input type="radio" name="genero" value="no-binario">No-binario
+            <br>
+    Aceptas terminos y condiciones: <br>
+    Nombre y apellidos en la plataforma <input type="checkbox" name="acepto-nombre-apellidos"><br>
+    Publicar tu dirreccion de correo <input type="checkbox" name="acepto-correo"><br>
+    E-mail<input type="text" name="e-mail" /><br />
+    Comentarios <textarea type="comment" name="comentario"></textarea><br />
+    <input type="submit" />
+  </form>
+</body>
+
+</html>
